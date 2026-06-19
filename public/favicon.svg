@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="crossGradient" x1="12" x2="52" y1="10" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45d9ef"/>
+      <stop offset="1" stop-color="#f6c453"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#070a12"/>
+  <path fill="url(#crossGradient)" d="M27 10h10v14h13v10H37v20H27V34H14V24h13z"/>
+  <path fill="#fff" fill-opacity=".28" d="M37 10v14h13v5H32V10z"/>
+</svg>

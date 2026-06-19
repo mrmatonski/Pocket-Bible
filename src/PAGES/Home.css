@@ -1,0 +1,21 @@
+.home {
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - 120px);
+}
+
+.home h1 {
+  max-width: 780px;
+}
+
+.home p {
+  max-width: 620px;
+  margin: 22px auto 30px;
+  color: var(--text);
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+}
+
+.home a {
+  display: inline-flex;
+  text-decoration: none;
+}

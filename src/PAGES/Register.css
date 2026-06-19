@@ -1,0 +1,8 @@
+.register form {
+  display: grid;
+  width: min(420px, 100%);
+  gap: 14px;
+  margin: 28px auto 0;
+  padding: 24px;
+  border-radius: 8px;
+}

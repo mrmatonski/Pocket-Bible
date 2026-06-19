@@ -1,0 +1,22 @@
+.favorite-card {
+  display: grid;
+  width: min(720px, 100%);
+  gap: 12px;
+  margin: 0 auto;
+  padding: 22px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.favorite-card h3 {
+  color: var(--accent-strong);
+  font-size: 1.1rem;
+}
+
+.favorite-card button {
+  justify-self: start;
+  min-height: 38px;
+  color: var(--danger);
+  background: rgba(186, 26, 26, 0.1);
+  box-shadow: none;
+}

@@ -1,0 +1,8 @@
+.favorites {
+  display: grid;
+  gap: 18px;
+}
+
+.favorites h1 {
+  margin-bottom: 10px;
+}
