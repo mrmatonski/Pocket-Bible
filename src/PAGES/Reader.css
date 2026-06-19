@@ -1,0 +1,12 @@
+.reader h1 {
+  width: min(980px, calc(100% - 32px));
+  margin: 56px auto 28px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .reader h1 {
+    width: min(100% - 24px, 980px);
+    margin-top: 34px;
+  }
+}
